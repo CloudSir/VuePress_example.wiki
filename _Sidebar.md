@@ -1,2 +1,2 @@
 sddddddddddddddghsgdhsgdhsdsdsdsdsd
-* [two](./two.md)
+* [two](./two)
